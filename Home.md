@@ -1,5 +1,23 @@
 Welcome to the Disarm wiki!
 
+1) Each Player is Given a bomb, disguised as a random block (to match theme of map)
+2) Each Player places their block in the map, for the opposite team to find and disarm
+3) The Teams swap back to their building and are given a pair of shears with a set durability
+4) The team must search through their map, testing blocks to try and find the bombs the other team placed.
+5) If the shears run out, they must return to the entrance of the map to pick up a new set and continue searching
+6) If a bomb is found, it must be returned to the start of the map and placed in a safe disposal chest
+7) Once one team has found all of their bombs and placed them all in the safe disposal chest, the other team's base explodes
+
+
+
+
+
+
+
+
+
+
+
 ## Documentation
 
 Disarm is a minigame with two teams which start in two separate buildings. Inside each building is three bombs, which will appear as TNT. To disarm the bomb you must break it with shears and bring it back to your spawn zone where you put it in a chest. A timer counts down in this mode and so it is a possibility that both teams can lose. If only one team wins, the game ends and tokens are added to the winning players. If both teams win, they are teleported to a final zone where there is only one bomb. The objective of this mode is to sabotage the opposing teams spawn zone and set it off. PvP is enabled. If the person carrying the bomb gets killed, the bomb gets reset.
