@@ -1,22 +1,12 @@
 Welcome to the Disarm wiki!
 
-1) Each Player is Given a bomb, disguised as a random block (to match theme of map)
-2) Each Player places their block in the map, for the opposite team to find and disarm
-3) The Teams swap back to their building and are given a pair of shears with a set durability
-4) The team must search through their map, testing blocks to try and find the bombs the other team placed.
-5) If the shears run out, they must return to the entrance of the map to pick up a new set and continue searching
-6) If a bomb is found, it must be returned to the start of the map and placed in a safe disposal chest
-7) Once one team has found all of their bombs and placed them all in the safe disposal chest, the other team's base explodes
-
-
-
-
-
-
-
-
-
-
+1. Each Player is Given a bomb, disguised as a random block (to match theme of map)
+2. Each Player places their block in the map, for the opposite team to find and disarm
+3. The Teams swap back to their building and are given a pair of shears with a set durability
+4. The team must search through their map, testing blocks to try and find the bombs the other team placed.
+5. If the shears run out, they must return to the entrance of the map to pick up a new set and continue searching
+6. If a bomb is found, it must be returned to the start of the map and placed in a safe disposal chest
+7. Once one team has found all of their bombs and placed them all in the safe disposal chest, the other team's base explodes
 
 ## Documentation
 
